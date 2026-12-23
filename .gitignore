@@ -1,0 +1,26 @@
+# Conservative allowlist: new files are excluded until explicitly reviewed.
+/*
+!/.gitignore
+!/requirements.txt
+!/README.md
+!/GIT_REPOSITORY_GUIDE.md
+!/code/
+/code/*
+!/code/train.py
+!/code/train_four_label.py
+!/code/multipatient.py
+!/code/dataset_experiments.py
+!/code/audit_exports.py
+!/code/export_audit_report.py
+!/code/training_visuals.py
+!/code/experiment_dashboard.py
+!/code/real_pilot.py
+!/code/balanced_split.py
+!/code/report_run.py
+!/code/test_balanced_pipeline.py
+!/code/test_multipatient.py
+!/code/test_dataset_experiments.py
+!/code/run_checks.py
+# Review every allowed file before committing or sharing.
+# Research data, generated runs, model weights, archives, local configs,
+# environments, screenshots and other files remain excluded by default.
